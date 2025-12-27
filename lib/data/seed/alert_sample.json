@@ -1,0 +1,8 @@
+{
+  "ts": "2025-12-25T09:15:07Z",
+  "machine_id": "M-101",
+  "rule": "idle_gt_30min",
+  "severity": "high",
+  "msg": "Idle > 30 min",
+  "id": "evt-7f3a9c"
+}
